@@ -123,10 +123,11 @@ headers = { 'X-Auth-Token': token}
   - numberOfTeams: 球队总数
   - year: 赛季开始时间
 
+
 ## 表1.1 欧洲联赛中英对照表
 
 |序号|联赛全名|中文|联赛简称|中文|
-|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--:|:--:|
 |444|European Championships France|巴西足球甲级联赛|BSA|巴甲|
 |445|Premier League|英格兰足球超级联赛|PL|英超|
 |446|Championship|英格兰足球冠军联赛|ELC|英冠|
